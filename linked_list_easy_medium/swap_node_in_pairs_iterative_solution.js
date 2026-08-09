@@ -24,8 +24,8 @@ var swapPairs = function (head) {
     n.next = c;
 
     p = c;
-    c = p.next;
-    n = c && c.next;
+    c = p?.next;
+    n = c?.next;
   }
 
   return sNode.next;
